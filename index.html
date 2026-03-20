@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Landing Page</title>
     <link rel="stylesheet" href="./styles.css">
    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
@@ -14,9 +14,10 @@
     <!-- header start here  -->
     <header id="header">
         <nav id="navbar">
-            <h1>Rahat Ullah Afridi</h1>
-            
+            <h1>Landing Page</h1>
+            <i class="fa fa-2x fa-bars menu-toggle" onclick="toggleMenu()"></i>
             <ul>
+                <li><a href="#hero-section">Home</a></li>
                 <li><a href="#feature">Features</a></li>
                 <li><a href="#About">About</a></li>
                 <li><a href="#services">Services</a></li>
@@ -29,7 +30,7 @@
         </nav>
     </header>
     <!-- header ends here  -->
-     <main>
+    <main>
             <!-- hero section start here  -->
      <section id="hero-section">
         <div id="hero-div">
@@ -37,23 +38,18 @@
            <div> <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sed commodo nibh ante facilisis bibendum.</p></div>
           <div><button id="btn-hero">Learn More</button></div>
         </div>
-     </section>
-
-
+     </section> 
      <!-- feature section start here  -->
       <section id="feature">
-        <div id="feature-container">
-            <!-- featur div  -->
-                <div class="feature-heading">
+        <div class="feature-container">
                     <h1>FEATURE</h1>
-                </div>
                 <!-- multi boxes  -->
                 <div class="feature-boxes">
                     <!-- box 1  -->
                     <div class="feature-box">
                         <i  class="fa fa-comments fa-3x icons-4"></i>
-                        <div><h3>Lorem Impsum</h3></div>
-                        <div><p>Lorem ipsum dolor sit amet placerat facilisis felis mi in tempus eleifend pellentesque natoque etiam.</p></div>
+                        <h3>Lorem Impsum</h3>
+                        <p>Lorem ipsum dolor sit amet placerat facilisis  felis mi in tempus eleifend  pellentesque natoque etiam.</p>
                     </div>
                      <!-- box 2  -->
                     <div class="feature-box">
@@ -79,202 +75,202 @@
         </div>
       </section>
       <!-- About Section start here  -->
-       <section id="About">
-            <div id="main-about-container">
-                <!-- left image div  -->
+    <section id="About">
+        <div class="about-container">
+            <!-- left image div -->
+            <div class="about-left-side">
                 <div class="about-left">
                     <img src="./photos/about.jpg.jpeg" alt="about-image" class="aboutimg">
                 </div>
-                <!-- right side about content  -->
+            </div>
+            <!-- right side about content  -->
+            <div class="about-right-side">
                 <div class="about-right">
                     <div class="about-right-content">
-                    <h2>About Us</h2>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-                    <h3>
-                        Why choose us ?
-                    </h3>
+                        <h2>About Us</h2>
+                        <!-- <p>Lorem ipsum dolor sit amet, -->
+                            consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                            Ut enim
+                            ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+                            consequat.
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                            labore et
+                            dolore magna aliqua.</p>
+                        <h3>
+                            Why choose us ?
+                        </h3>
                     </div>
-               
-                 <!-- right side about ul part content -->
-                 <div class="ul-columns">
-                  <div class="about-ul">
-                    <ul>
-                        <li><i class="fa fa-check"></i>
-Lorem ipsum dolo</li><br>
-                        <li><i class="fa fa-check"></i>
-Tempor incididunt</li><br>
-                        <li><i class="fa fa-check"></i>
-Lorem ipsum dolor</li><br>
-                        <li><i class="fa fa-check"></i>
-Incididunt ut labore</li><br>
-                    </ul>
-                  </div>
-                 <div class="ul-columns">
-                  <div class="about-ul">
-                    <ul>
-                        <li><i class="fa fa-check"></i>
-Lorem ipsum dolo</li><br>
-                        <li><i class="fa fa-check"></i>
-Tempor incididunt</li><br>
-                        <li><i class="fa fa-check"></i>
-Lorem ipsum dolor</li><br>
-                        <li><i class="fa fa-check"></i>
-Incididunt ut labore</li><br>
-                    </ul>
-                  </div>
-                 </div>
+    
+                    <!-- right side about ul part content -->
+                    <div class="ul-columns">
+                        <div class="about-ul">
+                            <ul>
+                                <li><i class="fa fa-check"></i>
+                                    Lorem ipsum dolo</li><br>
+                                <li><i class="fa fa-check"></i>
+                                    Tempor incididunt</li><br>
+                                <li><i class="fa fa-check"></i>
+                                    Lorem ipsum dolor</li><br>
+                                <li><i class="fa fa-check"></i>
+                                    Incididunt ut labore</li><br>
+                            </ul>
+                        </div>
+                        
+                            <div class="about-ul">
+                                <ul>
+                                    <li><i class="fa fa-check"></i>
+                                        Lorem ipsum dolo</li><br>
+                                    <li><i class="fa fa-check"></i>
+                                        Tempor incididunt</li><br>
+                                    <li><i class="fa fa-check"></i>
+                                        Lorem ipsum dolor</li><br>
+                                    <li><i class="fa fa-check"></i>
+                                        Incididunt ut labore</li><br>
+                                </ul>
+                            </div>
+                    </div>
                 </div>
             </div>
-       </section>
-       <!-- Our services section start here  -->
+        </div>
+    </section>
         <!-- OUR SERVICES SECTION -->
-<section id="services">
-  <div class="services-container">
-    <h1>OUR SERVICES</h1>
-    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit duis sed dapibus leonec.</p>
+    <section id="services">
+        <div class="services-container">
+            <h1>OUR SERVICES</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit duis sed dapibus leonec.</p>
 
-    <div class="services-boxes-align">
-      <div class="services-boxes-first3">
-        <!-- Service 1 -->
-        <div class="service-box">
-          <div class="service-icon">
-            <i class="fa fa-wordpress"></i>
-          </div>
-          <div>
-            <h2>Lorem ipsum dolor</h2>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sed asd commodo nibh ante facilisis bibendum dolor feugiat at.</p>
-          </div>
-        </div>
+            <div class="services-boxes-align">
+                <div class="services-boxes-first3">
+                    <!-- Service 1 -->
+                    <div class="service-box">
+                        <div class="service-icon">
+                            <i class="fa fa-wordpress"></i>
+                        </div>
+                        <div>
+                            <h2>Lorem ipsum dolor</h2>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam
+                                sed asd commodo nibh ante facilisis bibendum dolor feugiat at.</p>
+                        </div>
+                    </div>
 
-        <!-- Service 2 -->
-        <div class="service-box">
-          <div class="service-icon">
-            <i class="fa fa-shopping-cart"></i>
-          </div>
-          <div>
-            <h2>Lorem ipsum dolor</h2>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sed asd commodo nibh ante facilisis bibendum dolor feugiat at.</p>
-          </div>
-        </div>
+                    <!-- Service 2 -->
+                    <div class="service-box">
+                        <div class="service-icon">
+                            <i class="fa fa-shopping-cart"></i>
+                        </div>
+                        <div>
+                            <h2>Lorem ipsum dolor</h2>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam
+                                sed asd commodo nibh ante facilisis bibendum dolor feugiat at.</p>
+                        </div>
+                    </div>
 
-        <!-- Service 3 -->
-        <div class="service-box">
-          <div class="service-icon">
-            <i class="fa fa-cloud-download"></i>
-          </div>
-          <div>
-            <h2>Lorem ipsum dolor</h2>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sed asd commodo nibh ante facilisis bibendum dolor feugiat at.</p>
-          </div>
-        </div>
-      </div>
+                    <!-- Service 3 -->
+                    <div class="service-box">
+                        <div class="service-icon">
+                            <i class="fa fa-cloud-download"></i>
+                        </div>
+                        <div>
+                            <h2>Lorem ipsum dolor</h2>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam
+                                sed asd commodo nibh ante facilisis bibendum dolor feugiat at.</p>
+                        </div>
+                    </div>
+                </div>
 
-      <div class="services-boxes-last3">
-        <!-- Service 4 -->
-        <div class="service-box">
-          <div class="service-icon">
-            <i class="fa fa-language"></i>
-          </div>
-          <div>
-            <h2>Lorem ipsum dolor</h2>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sed asd commodo nibh ante facilisis bibendum dolor feugiat at.</p>
-          </div>
-        </div>
+                <div class="services-boxes-last3">
+                    <!-- Service 4 -->
+                    <div class="service-box">
+                        <div class="service-icon">
+                            <i class="fa fa-language"></i>
+                        </div>
+                        <div>
+                            <h2>Lorem ipsum dolor</h2>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam
+                                sed asd commodo nibh ante facilisis bibendum dolor feugiat at.</p>
+                        </div>
+                    </div>
 
-        <!-- Service 5 -->
-        <div class="service-box">
-          <div class="service-icon">
-            <i class="fa fa-plane"></i>
-          </div>
-          <div>
-            <h2>Lorem ipsum dolor</h2>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sed asd commodo nibh ante facilisis bibendum dolor feugiat at.</p>
-          </div>
-        </div>
+                    <!-- Service 5 -->
+                    <div class="service-box">
+                        <div class="service-icon">
+                            <i class="fa fa-plane"></i>
+                        </div>
+                        <div>
+                            <h2>Lorem ipsum dolor</h2>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam
+                                sed asd commodo nibh ante facilisis bibendum dolor feugiat at.</p>
+                        </div>
+                    </div>
 
-        <!-- Service 6 -->
-        <div class="service-box">
-          <div class="service-icon">
-            <i class="fa fa-pie-chart"></i>
-          </div>
-          <div>
-            <h2>Lorem ipsum dolor</h2>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sed asd commodo nibh ante facilisis bibendum dolor feugiat at.</p>
-          </div>
+                    <!-- Service 6 -->
+                    <div class="service-box">
+                        <div class="service-icon">
+                            <i class="fa fa-pie-chart"></i>
+                        </div>
+                        <div>
+                            <h2>Lorem ipsum dolor</h2>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam
+                                sed asd commodo nibh ante facilisis bibendum dolor feugiat at.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
-      </div>
-    </div>
-  </div>
-</section>
+    </section>
 
 <!-- Font Awesome link (add in <head> if not already added) -->
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-
-        <!-- services section ends here  -->
+<!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"> -->
 
             <!-- Gallery section start here  -->
-        <section id="Gallery">
+    <section id="Gallery">
             <div id="Gallery-container">
                 <!-- top of gallery  -->
                 <div class="gallery-text">
-                    <h2>GALLERY</h2>
+                    <h1>GALLERY</h1>
                     <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit duis sed dapibus leonec.</p>
                 </div>
                 <!-- the images of gallery  -->
-                <div class="images-main-container">
-                   <div class="gallery-firstimages imagebox">
-                     <!-- image 1  -->
-                    <div>
-                        <img src="/photos/01-small.jpg.jpeg" alt="Projectile title" >
-                    </div>
-                    <!-- image 2  -->
-                    <div>
-                        <img src="./photos/02-small.jpg.jpeg" alt="image ">
-                    </div>
-                    <!-- image 3 -->
-                    <div>
-                        <img src="./photos/03-small.jpg.jpeg" alt="third image">
-                    </div>
-                   </div>
-
-
-                   <div class="gallery-middleimages imagebox">
-                         <!-- image 4 -->
-                    <div>
-                        <img src="./photos/04-small.jpg.jpeg" alt="fourth image">
-                    </div>
-                    <!-- image 5 -->
-                    <div><img src="./photos/05-small.jpg.jpeg" alt="image"></div>
-                    <!-- image 6  -->
-                   
-                         <div><img src="./photos/06-small.jpg.jpeg" alt="image">
-                   </div>
-                   </div>
-                  <div class="gallery-lastimages imagebox">
-                    <!-- image 7 -->
-                    <div>
-                        <img src="./photos/07-small.jpg.jpeg" alt="image">
-                    </div>
-                    <!-- image 8 -->
-                    <div>
-                        <img src="./photos/08-small.jpg.jpeg" alt="normal image">
-                    </div>
-                    <!-- image 9  -->
-                    <div>
-                        <img src="./photos/09-small.jpg.jpeg" alt="normal image">
-                    </div>
-                   </div>
+                <di class="images-main-container">
+                        <!-- image 1  -->
+                        <div class="image-box">
+                            <img src="/photos/01-small.jpg.jpeg" alt="Projectile title">
+                        </div>
+                        <!-- image 2  -->
+                        <div class="image-box">
+                            <img src="./photos/02-small.jpg.jpeg" alt="image ">
+                        </div>
+                        <!-- image 3 -->
+                        <div class="image-box">
+                            <img src="./photos/03-small.jpg.jpeg" alt="third image">
+                        </div>
+                        <!-- image 4 -->
+                        <div class="image-box">
+                            <img src="./photos/04-small.jpg.jpeg" alt="fourth image">
+                        </div>
+                        <!-- image 5 -->
+                        <div class="image-box"><img src="./photos/05-small.jpg.jpeg" alt="image"></div>
+                        <!-- image 6  -->
+                        <div class="image-box"><img src="./photos/06-small.jpg.jpeg" alt="image">
+                        </div>
+                        <!-- image 7 -->
+                        <div class="image-box">
+                            <img src="./photos/07-small.jpg.jpeg" alt="image">
+                        </div>
+                        <!-- image 8 -->
+                        <div class="image-box">
+                            <img src="./photos/08-small.jpg.jpeg" alt="normal image">
+                        </div>
                 </div>
             </div>
-        </section>
-<!-- gallery section ends here  -->
+    </section>
 
-<!-- what our clients say section start here  -->
+    <!-- what our clients say section start here  -->
         <section id="Testimonials">
             <div class="testimonial-container">
-                <div>
-                    <h2>What Our Client Says</h2>
-                </div>
+
+                    <h2>Our Clients</h2>
+                    
                 <!-- images dives start here  -->
                 <div class="main-testimonials-image-container">
                    <div class="testimonials-1st-3images">
@@ -287,8 +283,7 @@ Incididunt ut labore</li><br>
                             <p>""Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at.""</p>
                             <h3>- john Doe</h3>
                         </div>
-                    
-                </div>
+                    </div>
                 <!-- image 2 -->
                     <div class="testimonial-image-box">
                         <div class="image-part">
@@ -408,7 +403,7 @@ Incididunt ut labore</li><br>
                 </div>
             
             <!-- title div ends here  -->
-                <form action="get">
+                <form action="post">
                     <div class="name-email-div">
                     <div class="name-input">
                     <input type="text" placeholder="Name">
@@ -421,7 +416,7 @@ Incididunt ut labore</li><br>
                     <div class="textarea-input">
                     <textarea placeholder="Message"></textarea><br><br>
                     </div>
-                    <button class="contact-form-btn">Send Message</button>
+                    <button type="submit" class="contact-form-btn">Send Message</button>
                 </form>
                 </div>
                 <!-- right side  -->
@@ -430,7 +425,7 @@ Incididunt ut labore</li><br>
                         Contact Info
                     </h3>
                     <span>Address</span>
-                    <p>Ghundi Jamrud District Khyber, Peshawa Pakistan</p>
+                    <p>Peshawa, Pakistan</p>
                     <span>Phone</span>
                     <p>+92 332 960 99 49</p>
                     <span>Email</span>
@@ -457,9 +452,7 @@ Incididunt ut labore</li><br>
      <footer>
         <p>&copy; 2025. Rahat Ullah Land Page| All right reserved.| </p>
      </footer>
-
-        
-
+     <script src="./script.js"></script>
 
 </body>
 </html>
